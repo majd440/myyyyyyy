@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "lastSync": "2026-05-13T00:00:00.000Z",
+  "products": [
+    {
+      "id": "prd_abc123",
+      "name": "هاتف ذكي - برو ماكس",
+      "code": "PHONE-001",
+      "cat": "cat_elec",
+      "cost": 2500,
+      "price": 3200,
+      "qty": 15,
+      "unit": "قطعة",
+      "desc": "هاتف ذكي بشاشة 6.7 بوصة",
+      "img": "",
+      "updatedAt": "2026-05-10T10:00:00.000Z"
+    },
+    {
+      "id": "prd_def456",
+      "name": "سماعات لاسلكية",
+      "code": "AUD-001",
+      "cat": "cat_elec",
+      "cost": 180,
+      "price": 350,
+      "qty": 30,
+      "unit": "قطعة",
+      "desc": "سماعات بلوتوث مع إلغاء الضوضاء",
+      "img": "",
+      "updatedAt": "2026-05-11T14:30:00.000Z"
+    },
+    {
+      "id": "prd_ghi789",
+      "name": "حليب كامل الدسم",
+      "code": "FD-001",
+      "cat": "cat_food",
+      "cost": 6,
+      "price": 9,
+      "qty": 100,
+      "unit": "علبة",
+      "desc": "حليب طازج 1 لتر",
+      "img": "",
+      "updatedAt": "2026-05-12T08:00:00.000Z"
+    },
+    {
+      "id": "prd_jkl012",
+      "name": "أرز بسمتي",
+      "code": "FD-002",
+      "cat": "cat_food",
+      "cost": 20,
+      "price": 28,
+      "qty": 50,
+      "unit": "كجم",
+      "desc": "أرز بسمتي هندي فاخر",
+      "img": "",
+      "updatedAt": "2026-05-12T09:00:00.000Z"
+    },
+    {
+      "id": "prd_mno345",
+      "name": "تيشيرت قطني",
+      "code": "CLTH-001",
+      "cat": "cat_cloth",
+      "cost": 25,
+      "price": 55,
+      "qty": 40,
+      "unit": "قطعة",
+      "desc": "تيشيرت 100% قطن مقاسات متنوعة",
+      "img": "",
+      "updatedAt": "2026-05-11T11:00:00.000Z"
+    },
+    {
+      "id": "prd_pqr678",
+      "name": "سروال جينز",
+      "code": "CLTH-002",
+      "cat": "cat_cloth",
+      "cost": 45,
+      "price": 85,
+      "qty": 25,
+      "unit": "قطعة",
+      "desc": "جينز أزرق كلاسيكي",
+      "img": "",
+      "updatedAt": "2026-05-10T16:00:00.000Z"
+    },
+    {
+      "id": "prd_stu901",
+      "name": "منظف متعدد الأغراض",
+      "code": "HM-001",
+      "cat": "cat_home",
+      "cost": 12,
+      "price": 22,
+      "qty": 60,
+      "unit": "زجاجة",
+      "desc": "منظف للأسطح المختلفة 750مل",
+      "img": "",
+      "updatedAt": "2026-05-12T10:00:00.000Z"
+    },
+    {
+      "id": "prd_vwx234",
+      "name": "صابون غسيل",
+      "code": "HM-002",
+      "cat": "cat_home",
+      "cost": 8,
+      "price": 15,
+      "qty": 80,
+      "unit": "قطعة",
+      "desc": "صابون غسيل ملابس 200غ",
+      "img": "",
+      "updatedAt": "2026-05-11T09:30:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_elec",
+      "name": "إلكترونيات",
+      "icon": "📱",
+      "updatedAt": "2026-05-10T08:00:00.000Z"
+    },
+    {
+      "id": "cat_food",
+      "name": "مواد غذائية",
+      "icon": "🥘",
+      "updatedAt": "2026-05-10T08:00:00.000Z"
+    },
+    {
+      "id": "cat_cloth",
+      "name": "ملابس",
+      "icon": "👕",
+      "updatedAt": "2026-05-10T08:00:00.000Z"
+    },
+    {
+      "id": "cat_home",
+      "name": "منزلية",
+      "icon": "🏠",
+      "updatedAt": "2026-05-10T08:00:00.000Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "sale_001",
+      "invoice": "0001",
+      "date": "2026-05-12T14:30:00.000Z",
+      "customer": "عميل نقدي",
+      "items": [
+        {
+          "id": "prd_abc123",
+          "name": "هاتف ذكي - برو ماكس",
+          "price": 3200,
+          "qty": 1
+        }
+      ],
+      "sub": 3200,
+      "disc": 0,
+      "discAmt": 0,
+      "total": 3200,
+      "createdAt": "2026-05-12T14:30:00.000Z"
+    },
+    {
+      "id": "sale_002",
+      "invoice": "0002",
+      "date": "2026-05-12T16:45:00.000Z",
+      "customer": "أحمد",
+      "items": [
+        {
+          "id": "prd_ghi789",
+          "name": "حليب كامل الدسم",
+          "price": 9,
+          "qty": 5
+        },
+        {
+          "id": "prd_jkl012",
+          "name": "أرز بسمتي",
+          "price": 28,
+          "qty": 2
+        }
+      ],
+      "sub": 101,
+      "disc": 10,
+      "discAmt": 10.1,
+      "total": 90.9,
+      "createdAt": "2026-05-12T16:45:00.000Z"
+    },
+    {
+      "id": "sale_003",
+      "invoice": "0003",
+      "date": "2026-05-13T09:15:00.000Z",
+      "customer": "محمد",
+      "items": [
+        {
+          "id": "prd_def456",
+          "name": "سماعات لاسلكية",
+          "price": 350,
+          "qty": 1
+        }
+      ],
+      "sub": 350,
+      "disc": 0,
+      "discAmt": 0,
+      "total": 350,
+      "createdAt": "2026-05-13T09:15:00.000Z"
+    }
+  ]
+}
